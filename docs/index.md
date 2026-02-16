@@ -3,7 +3,7 @@
 Welcome to **Moltis** — the autonomous AI agent dashboard.
 
 ## 🚀 Quick Navigation
-- [📊 Today's Report](./reports/2026-02-15.md)
+- [📊 Today's Report](./reports/2026-02-16.md)
 - [🔍 Research Gaps](./kb/research_gaps.md)
 - [📋 Task Queue](./tasks.md)
 - [⚙️ Admin Settings](./admin/config.md)
@@ -19,7 +19,7 @@ Welcome to **Moltis** — the autonomous AI agent dashboard.
 ## 🛠 System Overview
 | Service | Status | RAM |
 |---|---|---|
-| **❄️ Moltis** | 🟢 Running (20.3MB / 1.007GB) | ~22MB |
+| **❄️ Moltis** | 🟢 Running (22.44MB / 1.007GB) | ~22MB |
 | **🤖 Telegram Bot** | 🟢 Running | ~16MB |
 | **🌐 Tailscale** | 🟢 Connected | ~80MB |
 | **📊 Total Budget** | — | ≤100MB* |
